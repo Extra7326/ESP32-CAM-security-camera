@@ -2,7 +2,7 @@
 Stream video, phát hiện chuyển động, nhận dạng người (YOLOv8) và gửi ảnh cảnh báo qua Discord.
 
 ## Phần cứng
-ESP32-CAM, mạch nạp USB.
+ESP32-CAM, mạch nạp USB, camera OV2640.
 
 ## Cài đặt
 1. Cài Python, sau đó chạy: `pip install flask opencv-python numpy requests ultralytics`
